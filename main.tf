@@ -1,3 +1,4 @@
+#database code
 # Database subnet group
  resource "aws_db_subnet_group" "db_subnet" {
   name       = "db-subnet"
